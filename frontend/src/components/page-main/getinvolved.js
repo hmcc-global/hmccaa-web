@@ -46,7 +46,11 @@ const steps = [
         href: "https://forms.gle/iyWherd9YBMySJCx8",
         external: true,
       },
-      { prefix: "Join a", text: "Life Group", href: "/get-involved/lifegroups" },
+      {
+        prefix: "Join a",
+        text: "Life Group",
+        href: "/get-involved/lifegroups",
+      },
     ],
   },
   {
@@ -55,7 +59,11 @@ const steps = [
     background: "bg-[#F8F4BD]",
     lead: "Believe in the gospel and commit to the church.",
     links: [
-      { prefix: "More on", text: "Membership", href: "/get-involved/membership" },
+      {
+        prefix: "More on",
+        text: "Membership",
+        href: "/get-involved/membership",
+      },
       { prefix: "More on", text: "Baptism", href: "/get-involved/baptism" },
       { prefix: "More on", text: "Church Gatherings", href: "/events" },
     ],
@@ -66,8 +74,16 @@ const steps = [
     background: "bg-[#FDE3ED]",
     lead: "Become a disciple who seeks Jesus, serves, and is sent.",
     links: [
-      { prefix: "Join a", text: "Ministry Team", href: "/get-involved/ministryteams" },
-      { prefix: "Our", text: "Mission Opportunities", href: "/get-involved/missions" },
+      {
+        prefix: "Join a",
+        text: "Ministry Team",
+        href: "/get-involved/ministryteams",
+      },
+      {
+        prefix: "Our",
+        text: "Mission Opportunities",
+        href: "/get-involved/missions",
+      },
     ],
   },
 ];
@@ -91,7 +107,9 @@ const GetInvolved = () => (
             <div
               className={`${background} flex-1 px-8 py-8 text-Shades-100 font-nunito`}
             >
-              <p className="font-bold text-[1.25rem] leading-normal mb-4">{lead}</p>
+              <p className="font-bold text-[1.25rem] leading-normal mb-4">
+                {lead}
+              </p>
               <ul className="list-disc pl-6 mb-0 flex flex-col gap-y-3 text-[1.25rem] leading-normal font-bold">
                 {links.map(({ prefix, text, suffix, href, external }) => (
                   <li key={text}>
