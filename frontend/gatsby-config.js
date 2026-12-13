@@ -129,6 +129,14 @@ module.exports = {
             file: "https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap",
           },
           {
+            name: "Merriweather",
+            file: "https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&display=swap",
+          },
+          {
+            name: "Nunito",
+            file: "https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap",
+          },
+          {
             name: "Bebas Neue",
             file: "https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap",
           },

@@ -70,7 +70,7 @@ const sections = [
   {
     key: "become",
     heading: "Become.",
-    background: "bg-[#FBC7DA]",
+    background: "bg-[#FDE3ED]",
     lead: "Become a disciple who seeks Jesus, serves, and is sent to make disciples.",
     body: (
       <>

@@ -228,6 +228,8 @@ const theme = {
     roboto: "Roboto",
     ubuntu: "Ubuntu",
     bebas: '"Bebas Neue"',
+    merriweather: "Merriweather",
+    nunito: "Nunito",
   },
   borderRadius: {
     none: "0",
