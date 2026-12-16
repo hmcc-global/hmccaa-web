@@ -110,7 +110,7 @@ const GetInvolved = () => (
               <p className="font-bold text-[1.25rem] leading-normal mb-4">
                 {lead}
               </p>
-              <ul className="list-disc pl-6 mb-0 flex flex-col gap-y-3 text-[1.25rem] leading-normal font-bold">
+              <ul className="list-disc pl-6 mb-0 flex flex-col gap-y-3 text-[1.25rem] leading-normal font-normal">
                 {links.map(({ prefix, text, suffix, href, external }) => (
                   <li key={text}>
                     {prefix}{" "}

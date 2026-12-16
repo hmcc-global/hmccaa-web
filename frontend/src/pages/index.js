@@ -59,11 +59,18 @@ const IndexPage = () => (
         </div>
       </div>
     </div>
-    <div className="content-padding-full">
-      <WelcomeMain />
-      <GetConnectedCircle />
-      <GetInvolved />
-      <UpcomingEvents />
+    {/* Get Involved is set apart by twice the usual section gap */}
+    <div className="w-full flex flex-col gap-y-[calc(var(--section-gap)*2)]">
+      <div className="content-padding-full">
+        <WelcomeMain />
+        <GetConnectedCircle />
+      </div>
+      <div className="content-padding-full">
+        <GetInvolved />
+      </div>
+      <div className="content-padding-full">
+        <UpcomingEvents />
+      </div>
     </div>
   </Layout>
 );
