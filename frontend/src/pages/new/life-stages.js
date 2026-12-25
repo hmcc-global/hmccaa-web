@@ -16,7 +16,7 @@ const lifeStages = [
       <StaticImage
         src="../../images/life-stages/covenant.jpg"
         width={297}
-        alt="Covenant - Married Couples Life Stage"
+        alt="A long table of married couples eating dinner together at someone's home, representing our Covenant ministry"
         className={`border-Accent-900 ${imageClassName}`}
       />
     ),
@@ -52,7 +52,7 @@ const lifeStages = [
       <StaticImage
         src="../../images/life-stages/focus.jpg"
         width={297}
-        alt="Focus - Single Adults Life Stage"
+        alt="Diverse group of single adults smiling and posing playfully together on a staircase, representing our Focus ministry"
         className={`border-Accent-700 ${imageClassName}`}
       />
     ),
@@ -87,7 +87,7 @@ const lifeStages = [
       <StaticImage
         src="../../images/life-stages/impact.jpg"
         width={297}
-        alt="Impact - Grad Students Life Stage"
+        alt="Group of graduate students at an outdoor sports event with group t-shirts and large flag, representing our Impact ministry"
         className={`border-Accent-300 ${imageClassName}`}
       />
     ),
@@ -118,7 +118,7 @@ const lifeStages = [
       <StaticImage
         src="../../images/life-stages/access.jpg"
         width={297}
-        alt="Access - Undergraduate Students Life Stage"
+        alt="Group of undergraduate students sitting on a staircase smiling and posing in unison, representing our Access ministry"
         className={`border-Error-300 ${imageClassName}`}
       />
     ),
@@ -157,7 +157,7 @@ const lifeStages = [
       <StaticImage
         src="../../images/life-stages/global-access.jpg"
         width={297}
-        alt="Global Access Life Stage"
+        alt="Group of international students in matching hoodies smiling and posing playfully outdoors, representing our Global Access ministry"
         className={`border-Success-500 ${imageClassName}`}
       />
     ),
@@ -201,7 +201,7 @@ const lifeStages = [
       <StaticImage
         src="../../images/life-stages/latitude-velocity.jpg"
         width={297}
-        alt="Latitude & Velocity - Youth Life Stage"
+        alt="Group of middle school and high school kids in festive attire, smiling and posing in fun ways, representing our Latitude and Velocity life stage"
         className={`border-Accent-500 ${imageClassName}`}
       />
     ),
@@ -237,7 +237,7 @@ const lifeStages = [
       <StaticImage
         src="../../images/life-stages/building-blocks.jpg"
         width={297}
-        alt="Building Blocks - Children Life Stage"
+        alt="Classroom full of young kids and teachers eating and having fun, representing our Building Blocks ministry"
         className={`border-Accent-1000 ${imageClassName}`}
       />
     ),

@@ -47,6 +47,7 @@ export const pageQuery = graphql`
           DisplayName
           Email
           Headshot {
+            alternativeText
             file {
               childImageSharp {
                 gatsbyImageData
@@ -65,6 +66,7 @@ export const pageQuery = graphql`
           FocusArea
         }
         Headshot {
+          alternativeText
           file {
             childImageSharp {
               gatsbyImageData

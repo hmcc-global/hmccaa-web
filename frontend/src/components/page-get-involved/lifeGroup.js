@@ -9,7 +9,7 @@ const LifeGroup = () => (
       <StaticImage
         src="../../images/LifeGroupImg.jpg"
         width={724}
-        alt="Life Group Next Step"
+        alt="Group of undergraduate students in matching black sweatshirts smiling and posing together outdoors on the grass"
       />
     </div>
     <div className="content-container">

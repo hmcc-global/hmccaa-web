@@ -13,7 +13,7 @@ const lifeStages = [
       <StaticImage
         src="../../images/families-life-stage.jpg"
         width={232}
-        alt="Families Life Stage"
+        alt="A few married couples and their kids at an outdoor hangout event"
       />
     ),
   },
@@ -25,7 +25,7 @@ const lifeStages = [
       <StaticImage
         src="../../images/single-adults-life-stage.jpg"
         width={232}
-        alt="Single Adults Life Stage"
+        alt="A diverse group of single adults at someone's home around a couch"
       />
     ),
   },
@@ -37,7 +37,7 @@ const lifeStages = [
       <StaticImage
         src="../../images/grad-students-life-stage.jpg"
         width={232}
-        alt="Grad Students Life Stage"
+        alt="A group of graduate students at someone's home smiling at the camera"
       />
     ),
   },
@@ -49,7 +49,7 @@ const lifeStages = [
       <StaticImage
         src="../../images/international-students-life-stage.jpg"
         width={232}
-        alt="International Students Life Stage"
+        alt="Group of international students sitting and smiling together inside a lecture hall"
       />
     ),
   },
@@ -61,7 +61,7 @@ const lifeStages = [
       <StaticImage
         src="../../images/undergrads-life-stage.jpg"
         width={232}
-        alt="Undergrads Life Stage"
+        alt="Group of undergraduate students smiling together on an outdoor hayride wagon"
       />
     ),
   },

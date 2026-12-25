@@ -7,6 +7,7 @@ const DeaconsSection = ({ deacons = [] }) => {
   const deaconInfo = deacons
     .map(deacon => ({
       gatsbyImageData: deacon.Headshot?.file?.childImageSharp?.gatsbyImageData,
+      imgAlt: deacon.Headshot?.alternativeText,
       name: deacon.DisplayName,
       email: deacon.Email,
       ministries: deacon.focus_areas?.map(fa => fa.FocusArea) || [],

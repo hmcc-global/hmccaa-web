@@ -23,7 +23,7 @@ const EventCard = ({ eventID, title, time, location, img, description }) => {
           <StaticImage
             className="mb-0"
             src="../../images/icons/clock-icon.png"
-            alt="Map"
+            alt=""
             width={20}
           />
           <p className="mb-0 text-black text-[0.625rem] leading-[0.9375rem] tracking-[0.0375rem] md:text-lg md:leading-[1.3125rem] md:tracking-[0.0525rem]">
@@ -35,7 +35,7 @@ const EventCard = ({ eventID, title, time, location, img, description }) => {
         <StaticImage
           className="mb-0"
           src="../../images/icons/map-pin-icon.png"
-          alt="Map"
+          alt=""
           width={20}
         />
         <p className="mb-0 text-black text-[0.625rem] leading-[0.9375rem] tracking-[0.0375rem] md:text-lg md:leading-[1.3125rem] md:tracking-[0.0525rem]">

@@ -18,15 +18,18 @@ const modalStyles = {
   },
 };
 
+const getMemberAlt = item =>
+  item?.imgAlt || (item?.name ? `Portrait of ${item.name}` : "");
+
 const TeamCardImage = ({ info }) =>
   info?.gatsbyImageData ? (
     <GatsbyImage
       image={info.gatsbyImageData}
-      alt={info.name || ""}
+      alt={getMemberAlt(info)}
       className="w-full mb-0"
     />
   ) : info?.img ? (
-    <img src={info.img} alt={info.name} className="w-full mb-0" />
+    <img src={info.img} alt={getMemberAlt(info)} className="w-full mb-0" />
   ) : (
     <div className="w-full pb-[101.5%] bg-[#5E5E5E]">&nbsp;</div>
   );
@@ -116,7 +119,7 @@ const TeamCard = ({ info, customClassName, showModal = false }) => {
         >
           <div className="flex flex-col">
             <div className="flex justify-end  pt-4 pb-6 pl-[1.125rem] pr-4 lg:pt-5 lg:pb-4 lg:px-5">
-              <button onClick={closeModal}>
+              <button onClick={closeModal} aria-label="Close">
                 <CloseIcon className="w-10 h-10 lg:w-[3.75rem] lg:h-[3.75rem]" />
               </button>
             </div>
@@ -126,13 +129,13 @@ const TeamCard = ({ info, customClassName, showModal = false }) => {
                   {member?.gatsbyImageData ? (
                     <GatsbyImage
                       image={member.gatsbyImageData}
-                      alt={member?.name || ""}
+                      alt={getMemberAlt(member)}
                       className="mb-0"
                     />
                   ) : (
                     <img
                       src={member?.img}
-                      alt={member?.name}
+                      alt={getMemberAlt(member)}
                       className="mb-0"
                     />
                   )}
