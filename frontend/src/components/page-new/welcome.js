@@ -10,7 +10,7 @@ const WelcomeSection = () => (
         <StaticImage
           src="../../images/new-welcome.jpg"
           width={540}
-          alt="Welcome"
+          alt="Church congregation meeting new people and talking to each other in the sanctuary after celebration"
         />
       </div>
     </div>

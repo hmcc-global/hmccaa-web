@@ -22,7 +22,7 @@ const BaptismPage = ({ pageContext }) => {
           <div className="gap-y-5 gap-x-15 flex flex-col lg:flex-row items-center lg:items-start">
             <div className="image-container lg:order-1">
               <StaticImage
-                alt="Baptism"
+                alt="Pastor baptizing a new believer in a water tank along with close friends nearby"
                 src="../../images/baptism.jpg"
                 width={580}
               />

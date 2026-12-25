@@ -14,7 +14,7 @@ const NotFoundPage = () => (
           <img
             className="object-contain w-full sm:px-8 px-24 sm:pt-4"
             src={ErrorImage}
-            alt="404 Error"
+            alt=""
           />
         </div>
         <div className="pl-2.5 px-8 pt-4 lg:pt-12 order-2 mt-0 sm:mt-20 mx-14 text-center sm:text-left">

@@ -57,7 +57,7 @@ const FiveEs = ({ links }) => {
               key={`fiveEInfo-${index}`}
               className="flex flex-col items-center lg:text-center"
             >
-              <div className="relative flex justify-center">
+              <div className="relative flex justify-center" aria-hidden="true">
                 <Circle color={item.color} />
                 <div className="absolute inset-0 text-Shades-0 text-center flex items-center justify-center">
                   <div className="text-[3.75em] lg:text-[2.75rem] font-bold leading-none">

@@ -11,7 +11,7 @@ const transformationList = [
     id: 1,
     image: (
       <StaticImage
-        alt="Alive Disciplehip Class"
+        alt="Small groups of people around tables learning about discipleship"
         src="../../images/alive-discipleship.jpg"
       />
     ),
@@ -25,7 +25,10 @@ const transformationList = [
     id: 2,
     title: "Apologetics: Love Has Reasons",
     image: (
-      <StaticImage alt="Apologetics Class" src="../../images/apologetics.jpg" />
+      <StaticImage
+        alt="Large class of people listening to a course about apologetics"
+        src="../../images/apologetics.jpg"
+      />
     ),
     description: [
       "Is Christianity the real deal? In this course we’ll interact with and address the uncertainties shared by others and ourselves. So often we can’t find God—not because he is too high or far away, but because he is so low, and so close.",
@@ -35,7 +38,10 @@ const transformationList = [
     id: 3,
     title: "Freedom Classes",
     image: (
-      <StaticImage alt="Freedom Class" src="../../images/freedom-class.jpg" />
+      <StaticImage
+        alt="Small group of brothers praying for each other during Freedom Class"
+        src="../../images/freedom-class.jpg"
+      />
     ),
     description: [
       "We all have areas in our lives that affect our spiritual growth and hinder us from fully surrendering our lives to God.",
@@ -48,7 +54,7 @@ const transformationList = [
     title: "Great Commission",
     image: (
       <StaticImage
-        alt="Great Commission Class"
+        alt="Small group of people discussing with each other on the Great Commission"
         src="../../images/great-commission.jpg"
       />
     ),
@@ -82,7 +88,7 @@ const TransformationPage = ({ pageContext }) => {
           <div className="gap-y-5 gap-x-15 flex flex-col lg:flex-row items-center lg:items-start">
             <div className="image-container lg:order-1">
               <StaticImage
-                alt="Transformation Classes"
+                alt="Someone walking up a long flight of steps with a book in hand"
                 src="../../images/transformation-classes-page.png"
               />
             </div>

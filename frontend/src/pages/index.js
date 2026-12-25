@@ -20,7 +20,7 @@ const IndexPage = () => (
               <StaticImage
                 className="w-full mb-0 inset-0"
                 layout="fullWidth"
-                alt="Sunday Celebration"
+                alt="Pastor baptizing a believer in a water tank inside the HMCC sanctuary while the congregation smiles and applauds"
                 src="../images/home-landing.jpg"
                 breakpoints={[750, 1080, 1366, 1920, 2560, 3840]}
                 // object-cover draws the 2.5:1 image at max(viewport width, wrapper height * 2.5);

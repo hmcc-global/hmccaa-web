@@ -9,7 +9,7 @@ const WelcomeMain = () => (
       <StaticImage
         src="../../images/welcomeMainImg.jpg"
         width={540}
-        alt="welcome page image"
+        alt="Wooden cross surrounded by a crowd of students in a circle inside the sanctuary"
       />
     </div>
     <div className="w-full text-left flex lg:block flex-col content-container">

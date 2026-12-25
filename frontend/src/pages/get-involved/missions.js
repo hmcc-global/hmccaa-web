@@ -24,7 +24,7 @@ const MissionsEmpty = () => {
       </p>
       <div className="image-container lg:order-1 shrink-0">
         <StaticImage
-          alt="Map of the world"
+          alt="Wooden world map with colorful pins at different locations"
           src="../../images/missions-empty-map.png"
         />
       </div>
@@ -37,7 +37,7 @@ const showImage = image => {
   return file?.childImageSharp?.gatsbyImageData ? (
     <GatsbyImage
       image={file?.childImageSharp?.gatsbyImageData}
-      alt={alternativeText}
+      alt={alternativeText || ""}
       className="h-full"
     />
   ) : (
