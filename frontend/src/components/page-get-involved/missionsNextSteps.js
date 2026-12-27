@@ -9,7 +9,7 @@ const MissionsNextStep = () => (
       <StaticImage
         src="../../images/missionsNextStepImg.jpg"
         width={540}
-        alt="Missions Next Step"
+        alt="Church members wearing gloves organizing painting supplies indoors for a local missions service project"
       />
     </div>
     <div className="content-container">

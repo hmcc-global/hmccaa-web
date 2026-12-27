@@ -9,7 +9,7 @@ const OurStory = () => {
         <StaticImage
           src="../../../images/about-our-story-greeters.jpg"
           width={540}
-          alt="Greeter"
+          alt="Top view of our sanctuary looking down at the audience and the stage with the pastor preaching in the middle"
           className="mb-0"
         />
       </div>

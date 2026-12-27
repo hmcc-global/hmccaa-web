@@ -32,7 +32,7 @@ const lgsArray = [
         src="../../images/life-stages/covenant.jpg"
         width={240}
         quality={95}
-        alt="Covenant Life group"
+        alt="A long table of married couples eating dinner together at someone's home, representing our Covenant ministry"
         objectFit="fill"
         className="w-full h-full"
         imgClassName="mb-0"
@@ -49,7 +49,7 @@ const lgsArray = [
         src="../../images/life-stages/focus.jpg"
         width={240}
         quality={95}
-        alt="Focus Life group"
+        alt="Diverse group of single adults smiling and posing playfully together on a staircase, representing our Focus ministry"
         objectFit="fill"
         className="w-full h-full"
         imgClassName="mb-0"
@@ -66,7 +66,7 @@ const lgsArray = [
         src="../../images/life-stages/impact.jpg"
         width={240}
         quality={95}
-        alt="Impact Life group"
+        alt="Group of graduate students at an outdoor sports event with group t-shirts and large flag, representing our Impact ministry"
         objectFit="fill"
         className="w-full h-full"
         imgClassName="mb-0"
@@ -83,7 +83,7 @@ const lgsArray = [
         src="../../images/life-stages/access.jpg"
         width={240}
         quality={95}
-        alt="Access Life group"
+        alt="Group of undergraduate students sitting on a staircase smiling and posing in unison, representing our Access ministry"
         objectFit="fill"
         className="w-full h-full"
         imgClassName="mb-0"
@@ -100,7 +100,7 @@ const lgsArray = [
         src="../../images/life-stages/global-access.jpg"
         width={240}
         quality={95}
-        alt="GA Life group"
+        alt="Group of international students in matching hoodies smiling and posing playfully outdoors, representing our Global Access ministry"
         objectFit="fill"
         className="w-full h-full"
         imgClassName="mb-0"
@@ -117,7 +117,7 @@ const lgsArray = [
         src="../../images/life-stages/latitude-velocity.jpg"
         width={240}
         quality={95}
-        alt="LatVel Life group"
+        alt="Group of middle school and high school kids in festive attire, smiling and posing in fun ways, representing our Latitude and Velocity life stage"
         objectFit="fill"
         className="w-full h-full"
         imgClassName="mb-0"
@@ -134,7 +134,7 @@ const lgsArray = [
         src="../../images/life-stages/building-blocks.jpg"
         width={240}
         quality={95}
-        alt="BB Life group"
+        alt="Classroom full of young kids and teachers eating and having fun, representing our Building Blocks ministry"
         objectFit="fill"
         className="w-full h-full"
         imgClassName="mb-0"
@@ -169,7 +169,6 @@ const GetConnectedCircleDesktop = () => (
                   desc={item.desc}
                   color={item.color}
                   img={item.img}
-                  alt={item.alt}
                 />
               </div>
             );
@@ -182,7 +181,7 @@ const GetConnectedCircleDesktop = () => (
 
 // title on bottom, white text
 // desc on right, white text, left aligned
-const DoubleGridDesktop = ({ title, desc, color, img, alt }) => (
+const DoubleGridDesktop = ({ title, desc, color, img }) => (
   <div className="w-[17rem] h-[17.5rem]">
     <div
       className={`w-[15.5rem] h-[15.5rem] left-[1.25rem] top-[1.75rem] absolute bg-${color}`}
@@ -202,7 +201,7 @@ const DoubleGridDesktop = ({ title, desc, color, img, alt }) => (
   </div>
 );
 
-const DoubleGridMobile = ({ title, desc, color, img, alt }) => {
+const DoubleGridMobile = ({ title, desc, color, img }) => {
   let descTextSize = desc.length > 16 ? "text-xs" : "text-sm";
   return (
     <div className="flex-col justify-start items-center gap-1 inline-flex">
@@ -256,7 +255,6 @@ const GetConnectedCircleMobile = () => (
           desc={lgsArray[0].desc}
           color={lgsArray[0].color}
           img={lgsArray[0].img}
-          alt={lgsArray[0].alt}
         />
       </RowMobile>
       <RowMobile>
@@ -265,14 +263,12 @@ const GetConnectedCircleMobile = () => (
           desc={lgsArray[1].desc}
           color={lgsArray[1].color}
           img={lgsArray[1].img}
-          alt={lgsArray[1].alt}
         />
         <DoubleGridMobile
           title={lgsArray[2].title}
           desc={lgsArray[2].desc}
           color={lgsArray[2].color}
           img={lgsArray[2].img}
-          alt={lgsArray[2].alt}
         />
       </RowMobile>
       <RowMobile>
@@ -281,14 +277,12 @@ const GetConnectedCircleMobile = () => (
           desc={lgsArray[3].desc}
           color={lgsArray[3].color}
           img={lgsArray[3].img}
-          alt={lgsArray[3].alt}
         />
         <DoubleGridMobile
           title={lgsArray[4].title}
           desc={lgsArray[4].desc}
           color={lgsArray[4].color}
           img={lgsArray[4].img}
-          alt={lgsArray[4].alt}
         />
       </RowMobile>
       <RowMobile>
@@ -297,14 +291,12 @@ const GetConnectedCircleMobile = () => (
           desc={lgsArray[5].desc}
           color={lgsArray[5].color}
           img={lgsArray[5].img}
-          alt={lgsArray[5].alt}
         />
         <DoubleGridMobile
           title={lgsArray[6].title}
           desc={lgsArray[6].desc}
           color={lgsArray[6].color}
           img={lgsArray[6].img}
-          alt={lgsArray[6].alt}
         />
       </RowMobile>
     </div>

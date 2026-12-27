@@ -20,7 +20,7 @@ const Partners = () => (
         {/* Fills its column like the banner below it: 540px from lg, the page's content width below */}
         <StaticImage
           src="../../../images/about-hmi.jpg"
-          alt="HMI Project"
+          alt="HMCC members in red t-shirts on a missions trip in Peru, teaching and doing activities with children at tables"
           layout="fullWidth"
           sizes="(min-width: 1024px) 540px, (min-width: 768px) calc(100vw - 112px), calc(100vw - 32px)"
         />

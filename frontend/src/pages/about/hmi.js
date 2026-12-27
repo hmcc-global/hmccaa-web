@@ -226,7 +226,10 @@ const HmiPage = ({
                                           Photo.file.childImageSharp
                                             .gatsbyImageData
                                         }
-                                        alt={Photo.alternativeText || ""}
+                                        alt={
+                                          Photo.alternativeText ||
+                                          (Name ? `Portrait of ${Name}` : "")
+                                        }
                                       />
                                     ) : (
                                       <div className="h-full w-full"></div>

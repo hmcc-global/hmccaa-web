@@ -6,6 +6,7 @@ const ButtonArrow = ({ className = "" }) => (
     viewBox="0 0 21 13"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
   >
     <g>
       <path d="M20.5303 7.03033C20.8232 6.73744 20.8232 6.26256 20.5303 5.96967L15.7574 1.1967C15.4645 0.903806 14.9896 0.903806 14.6967 1.1967C14.4038 1.48959 14.4038 1.96447 14.6967 2.25736L18.9393 6.5L14.6967 10.7426C14.4038 11.0355 14.4038 11.5104 14.6967 11.8033C14.9896 12.0962 15.4645 12.0962 15.7574 11.8033L20.5303 7.03033ZM0 7.25H20V5.75H0V7.25Z" />
@@ -76,7 +77,11 @@ const Arrows = ({ width, viewBox, direction, size }) => (
 );
 
 const Chevron = ({ direction, className }) => (
-  <svg className={`w-8 fill-none ${className}`} viewBox="0 0 32 32">
+  <svg
+    className={`w-8 fill-none ${className}`}
+    viewBox="0 0 32 32"
+    aria-hidden="true"
+  >
     <g>
       <path
         d={{ right: "M12 24L20 16L12 8" }[direction]}
@@ -91,6 +96,7 @@ const LaptopIcon = props => (
     viewBox="0 0 101 100"
     xmlns="http://www.w3.org/2000/svg"
     className={`fill-none ${props.className}`}
+    aria-hidden="true"
   >
     <path
       d="M91.125 65.625H88V28.125C88 25.6386 87.0123 23.254 85.2541 21.4959C83.496 19.7377 81.1114 18.75 78.625 18.75H22.375C19.8886 18.75 17.504 19.7377 15.7459 21.4959C13.9877 23.254 13 25.6386 13 28.125V65.625H9.875C9.0462 65.625 8.25134 65.9542 7.66529 66.5403C7.07924 67.1263 6.75 67.9212 6.75 68.75V75C6.75 77.4864 7.73772 79.871 9.49587 81.6291C11.254 83.3873 13.6386 84.375 16.125 84.375H84.875C87.3614 84.375 89.746 83.3873 91.5041 81.6291C93.2623 79.871 94.25 77.4864 94.25 75V68.75C94.25 67.9212 93.9208 67.1263 93.3347 66.5403C92.7487 65.9542 91.9538 65.625 91.125 65.625ZM19.25 28.125C19.25 27.2962 19.5792 26.5013 20.1653 25.9153C20.7513 25.3292 21.5462 25 22.375 25H78.625C79.4538 25 80.2487 25.3292 80.8347 25.9153C81.4208 26.5013 81.75 27.2962 81.75 28.125V65.625H19.25V28.125ZM88 75C88 75.8288 87.6708 76.6237 87.0847 77.2097C86.4987 77.7958 85.7038 78.125 84.875 78.125H16.125C15.2962 78.125 14.5013 77.7958 13.9153 77.2097C13.3292 76.6237 13 75.8288 13 75V71.875H88V75ZM59.875 34.375C59.875 35.2038 59.5458 35.9987 58.9597 36.5847C58.3737 37.1708 57.5788 37.5 56.75 37.5H44.25C43.4212 37.5 42.6263 37.1708 42.0403 36.5847C41.4542 35.9987 41.125 35.2038 41.125 34.375C41.125 33.5462 41.4542 32.7513 42.0403 32.1653C42.6263 31.5792 43.4212 31.25 44.25 31.25H56.75C57.5788 31.25 58.3737 31.5792 58.9597 32.1653C59.5458 32.7513 59.875 33.5462 59.875 34.375Z"
@@ -104,6 +110,7 @@ const MailIcon = ({ className = "scale-100" }) => (
     className={`fill-none ${className}`}
     viewBox="0 0 83 64"
     xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
   >
     <path
       d="M79 0.75H4C3.1712 0.75 2.37634 1.07924 1.79029 1.66529C1.20424 2.25134 0.875 3.0462 0.875 3.875V57C0.875 58.6576 1.53348 60.2473 2.70558 61.4194C3.87768 62.5915 5.4674 63.25 7.125 63.25H75.875C77.5326 63.25 79.1223 62.5915 80.2944 61.4194C81.4665 60.2473 82.125 58.6576 82.125 57V3.875C82.125 3.0462 81.7958 2.25134 81.2097 1.66529C80.6237 1.07924 79.8288 0.75 79 0.75ZM70.9648 7L41.5 34.0117L12.0352 7H70.9648ZM75.875 57H7.125V10.9805L39.3867 40.5547C39.9633 41.0839 40.7174 41.3776 41.5 41.3776C42.2826 41.3776 43.0367 41.0839 43.6133 40.5547L75.875 10.9805V57Z"
@@ -117,6 +124,7 @@ const InstaIcon = ({ className = "scale-100" }) => (
     className={`${className} fill-none`}
     viewBox="0 0 32 32"
     xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
   >
     <path
       id="Vector"
@@ -176,6 +184,7 @@ const CopyrightLogo = ({ className }) => (
     className={className}
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
   >
     <g>
       <path
@@ -190,6 +199,7 @@ const CloseIcon = ({ className }) => (
   <svg
     className={`${className} fill-none w-[1rem] h-[1rem] select-none inline-block shrink-0`}
     viewBox="0 0 60 60"
+    aria-hidden="true"
   >
     <path
       d="M48.2026 45.5475C48.3768 45.7217 48.515 45.9286 48.6093 46.1562C48.7036 46.3838 48.7521 
@@ -213,6 +223,7 @@ const Circle = ({ color }) => (
   <svg
     className="w-[7.5rem] h-[7.5rem] lg:w-20 lg:h-20 fill-none"
     viewBox="0 0 80 80"
+    aria-hidden="true"
   >
     <rect width="80" height="80" rx="40" className={color} />
     <path
@@ -223,7 +234,11 @@ const Circle = ({ color }) => (
 );
 
 const CalendarIcon = ({ className = "w-8 h-8" }) => (
-  <svg className={`fill-none ${className}`} viewBox="0 0 32 32">
+  <svg
+    className={`fill-none ${className}`}
+    viewBox="0 0 32 32"
+    aria-hidden="true"
+  >
     <path
       d="M26 4H23V3C23 2.73478 22.8946 2.48043 22.7071 2.29289C22.5196 2.10536 22.2652 2 22 2C21.7348 2 21.4804 2.10536 21.2929 
            2.29289C21.1054 2.48043 21 2.73478 21 3V4H11V3C11 2.73478 10.8946 2.48043 10.7071 2.29289C10.5196 2.10536 10.2652 2 10 
@@ -239,7 +254,12 @@ const CalendarIcon = ({ className = "w-8 h-8" }) => (
 );
 
 const UserIcon = () => (
-  <svg className="w-8 h-8 fill-none" viewBox="0 0 32 32" fill="none">
+  <svg
+    className="w-8 h-8 fill-none"
+    viewBox="0 0 32 32"
+    fill="none"
+    aria-hidden="true"
+  >
     <path
       d="M28.8658 26.4995C26.9621 23.2082 24.0283 20.8482 20.6046 19.7295C22.2981 18.7213 23.6139 17.1851 24.3498 15.3567C25.0858 
             13.5284 25.2012 11.509 24.6784 9.60869C24.1556 7.70838 23.0234 6.03224 21.4558 4.83765C19.8882 3.64306 17.9717 2.99609 16.0008 
@@ -263,7 +283,7 @@ const UserIcon = () => (
 );
 
 const BookIcon = () => (
-  <svg className="w-8 h-8 fill-none" viewBox="0 0 32 32">
+  <svg className="w-8 h-8 fill-none" viewBox="0 0 32 32" aria-hidden="true">
     <path
       d="M26 3H9C7.93913 3 6.92172 3.42143 6.17157 4.17157C5.42143 4.92172 5 5.93913 5 7V28C5 28.2652 5.10536 28.5196 
            5.29289 28.7071C5.48043 28.8946 5.73478 29 6 29H24C24.2652 29 24.5196 28.8946 24.7071 28.7071C24.8946 28.5196 
@@ -277,7 +297,7 @@ const BookIcon = () => (
 );
 
 const SeriesIcon = () => (
-  <svg className=" w-8 h-8 fill-none" viewBox="0 0 32 32">
+  <svg className=" w-8 h-8 fill-none" viewBox="0 0 32 32" aria-hidden="true">
     <path
       d="M11 8C11 7.73478 11.1054 7.48043 11.2929 7.29289C11.4804 7.10536 11.7348 7 12 7H27C27.2652 7 27.5196 7.10536 27.7071 
              7.29289C27.8946 7.48043 28 7.73478 28 8C28 8.26522 27.8946 8.51957 27.7071 8.70711C27.5196 8.89464 27.2652 9 27 9H12C11.7348 9 
@@ -301,7 +321,11 @@ const SeriesIcon = () => (
 );
 
 const AdsLogo = ({ className }) => (
-  <svg className={`fill-none ${className}`} viewBox="0 0 60 60">
+  <svg
+    className={`fill-none ${className}`}
+    viewBox="0 0 60 60"
+    aria-hidden="true"
+  >
     <g>
       <rect className="fill-[#FCFF8D] w-full h-full" />
       <path
@@ -363,7 +387,11 @@ const AdsLogo = ({ className }) => (
 );
 
 const KidsLogo = ({ className }) => (
-  <svg className={`fill-none ${className}`} viewBox="0 0 60 60">
+  <svg
+    className={`fill-none ${className}`}
+    viewBox="0 0 60 60"
+    aria-hidden="true"
+  >
     <g>
       <rect className="fill-[#FFC47D] w-full h-full" />
       <path
@@ -414,7 +442,11 @@ const KidsLogo = ({ className }) => (
 );
 
 const DocsLogo = ({ className }) => (
-  <svg className={`fill-none ${className}`} viewBox="0 0 60 60">
+  <svg
+    className={`fill-none ${className}`}
+    viewBox="0 0 60 60"
+    aria-hidden="true"
+  >
     <g>
       <rect className="fill-[#FE8383] w-full h-full" />
       <path
@@ -448,7 +480,11 @@ const DocsLogo = ({ className }) => (
 );
 
 const HostsLogo = ({ className }) => (
-  <svg className={`fill-none ${className}`} viewBox="0 0 60 60">
+  <svg
+    className={`fill-none ${className}`}
+    viewBox="0 0 60 60"
+    aria-hidden="true"
+  >
     <g>
       <rect className="fill-[#B1E5E7] w-full h-full" />
       <path
@@ -491,7 +527,11 @@ const HostsLogo = ({ className }) => (
 );
 
 const FacilitiesLogo = ({ className }) => (
-  <svg className={`fill-none ${className}`} viewBox="0 0 60 60">
+  <svg
+    className={`fill-none ${className}`}
+    viewBox="0 0 60 60"
+    aria-hidden="true"
+  >
     <g>
       <rect className="fill-[#A4EC99] w-full h-full" />
       <path
@@ -524,7 +564,11 @@ const FacilitiesLogo = ({ className }) => (
 );
 
 const VMLogo = ({ className }) => (
-  <svg className={`fill-none ${className}`} viewBox="0 0 60 60">
+  <svg
+    className={`fill-none ${className}`}
+    viewBox="0 0 60 60"
+    aria-hidden="true"
+  >
     <g>
       <rect className="fill-[#C1B5FF] w-full h-full" />
       <path
@@ -556,7 +600,11 @@ const VMLogo = ({ className }) => (
 );
 
 const WorshipLogo = ({ className }) => (
-  <svg className={`fill-none ${className}`} viewBox="0 0 60 60">
+  <svg
+    className={`fill-none ${className}`}
+    viewBox="0 0 60 60"
+    aria-hidden="true"
+  >
     <g>
       <rect className="fill-[#96BCFB] w-full h-full" />
       <path
@@ -589,6 +637,7 @@ const ArrowDropDown = () => (
   <svg
     viewBox="0 0 24 24"
     className="fill-none w-[1.5rem] h-[1.5rem] select-none inline-block shrink-0"
+    aria-hidden="true"
   >
     <path
       d="M6 9L12 15L18 9"
@@ -656,7 +705,11 @@ const BecomeSvg = () => (
 );
 
 const PinIcon = ({ className = "w-8 h-8" }) => (
-  <svg className={`${className} fill-none`} viewBox="0 0 32 32">
+  <svg
+    className={`${className} fill-none`}
+    viewBox="0 0 32 32"
+    aria-hidden="true"
+  >
     <path
       d="M16 8C15.0111 8 14.0444 8.29325 13.2221 8.84265C12.3999 9.39206 11.759 10.173 11.3806 11.0866C11.0022 12.0002 10.9031 13.0055 11.0961 13.9755C11.289 14.9454 11.7652 15.8363 12.4645 16.5355C13.1637 17.2348 14.0546 17.711 15.0245 17.9039C15.9945 18.0969 16.9998 17.9978 17.9134 17.6194C18.827 17.241 19.6079 16.6001 20.1573 15.7779C20.7068 14.9556 21 13.9889 21 13C21 11.6739 20.4732 10.4021 19.5355 9.46447C18.5979 8.52678 17.3261 8 16 8ZM16 16C15.4067 16 14.8266 15.8241 14.3333 15.4944C13.8399 15.1648 13.4554 14.6962 13.2284 14.1481C13.0013 13.5999 12.9419 12.9967 13.0576 12.4147C13.1734 11.8328 13.4591 11.2982 13.8787 10.8787C14.2982 10.4591 14.8328 10.1734 15.4147 10.0576C15.9967 9.94189 16.5999 10.0013 17.1481 10.2284C17.6962 10.4554 18.1648 10.8399 18.4944 11.3333C18.8241 11.8266 19 12.4067 19 13C19 13.7956 18.6839 14.5587 18.1213 15.1213C17.5587 15.6839 16.7956 16 16 16ZM16 2C13.0836 2.00331 10.2877 3.1633 8.22548 5.22548C6.1633 7.28766 5.00331 10.0836 5 13C5 16.925 6.81375 21.085 10.25 25.0312C11.794 26.8145 13.5318 28.4202 15.4312 29.8188C15.5994 29.9365 15.7997 29.9997 16.005 29.9997C16.2103 29.9997 16.4106 29.9365 16.5788 29.8188C18.4747 28.4196 20.2091 26.8139 21.75 25.0312C25.1812 21.085 27 16.925 27 13C26.9967 10.0836 25.8367 7.28766 23.7745 5.22548C21.7123 3.1633 18.9164 2.00331 16 2ZM16 27.75C13.9338 26.125 7 20.1562 7 13C7 10.6131 7.94821 8.32387 9.63604 6.63604C11.3239 4.94821 13.6131 4 16 4C18.3869 4 20.6761 4.94821 22.364 6.63604C24.0518 8.32387 25 10.6131 25 13C25 20.1537 18.0662 26.125 16 27.75Z"
       className="fill-Shades-100"
@@ -665,7 +718,11 @@ const PinIcon = ({ className = "w-8 h-8" }) => (
 );
 
 const ClockIcon = ({ className = "w-8 h-8" }) => (
-  <svg viewBox="0 0 32 32" className={`${className} fill-none`}>
+  <svg
+    viewBox="0 0 32 32"
+    className={`${className} fill-none`}
+    aria-hidden="true"
+  >
     <path
       d="M16 3C13.4288 3 10.9154 3.76244 8.77759 5.1909C6.63975 6.61935 4.97351 8.64968 3.98957 11.0251C3.00563 13.4006 2.74819 16.0144 3.2498 18.5362C3.75141 21.0579 4.98953 23.3743 6.80762 25.1924C8.6257 27.0105 10.9421 28.2486 13.4638 28.7502C15.9856 29.2518 18.5995 28.9944 20.9749 28.0104C23.3503 27.0265 25.3807 25.3603 26.8091 23.2224C28.2376 21.0846 29 18.5712 29 16C28.9964 12.5533 27.6256 9.24882 25.1884 6.81163C22.7512 4.37445 19.4467 3.00364 16 3ZM16 27C13.8244 27 11.6977 26.3549 9.88873 25.1462C8.07979 23.9375 6.66989 22.2195 5.83733 20.2095C5.00477 18.1995 4.78693 15.9878 5.21137 13.854C5.63581 11.7202 6.68345 9.7602 8.22183 8.22183C9.76021 6.68345 11.7202 5.6358 13.854 5.21136C15.9878 4.78692 18.1995 5.00476 20.2095 5.83733C22.2195 6.66989 23.9375 8.07979 25.1462 9.88873C26.3549 11.6977 27 13.8244 27 16C26.9967 18.9164 25.8367 21.7123 23.7745 23.7745C21.7123 25.8367 18.9164 26.9967 16 27ZM24 16C24 16.2652 23.8946 16.5196 23.7071 16.7071C23.5196 16.8946 23.2652 17 23 17H16C15.7348 17 15.4804 16.8946 15.2929 16.7071C15.1054 16.5196 15 16.2652 15 16V9C15 8.73478 15.1054 8.48043 15.2929 8.29289C15.4804 8.10536 15.7348 8 16 8C16.2652 8 16.5196 8.10536 16.7071 8.29289C16.8946 8.48043 17 8.73478 17 9V15H23C23.2652 15 23.5196 15.1054 23.7071 15.2929C23.8946 15.4804 24 15.7348 24 16Z"
       className="fill-Shades-100"

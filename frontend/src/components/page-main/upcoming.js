@@ -8,7 +8,7 @@ const UpcomingEvents = () => (
       <StaticImage
         src="../../images/upcomingEventsImg.jpg"
         width={540}
-        alt="UpcomingEventsImg"
+        alt="Smiling woman and man outdoors holding handmade welcome signs inviting people to HMCC's board game cafe"
       />
     </div>
     <div className="w-full text-left content-container">

@@ -44,7 +44,7 @@ const MapDetails = () => {
           <div className="lg:w-full h-full lg:overflow-hidden lg:rounded-tr-2xl lg:rounded-br-2xl border-[#D0E3ED] border-solid border-y-0 lg:border-y-[8px] border-x-[14px] bg-[#D0E3ED]">
             <StaticImage
               src="../../images/connect-updated-map-parking.png"
-              alt=""
+              alt="Map to Harvest Mission Community Church and parking locations, located between East Huron Street and East Ann Street, showing free street parking on E Ann St and N Ingalls St, reserved church parking on E Ann St, Sunday free parking at Dental School Parking Structure on Fletcher St and E Washington St, and pick-up and drop-off at Pharm School Loop"
               // Flat graphic with text: WebP rings around edges at any quality, while a
               // palette PNG is effectively lossless and smaller
               formats={["auto"]}

@@ -133,7 +133,7 @@ const MinistryTeamsPage = ({ pageContext }) => {
           <div className="gap-y-5 gap-x-15 flex flex-col md:flex-row items-center md:items-start">
             <div className="image-container md:order-1">
               <StaticImage
-                alt="Ministry Teams"
+                alt="Behind the scenes shot of the sound team and video ministry teams serving on a Sunday morning"
                 src="../../images/ministry-teams-main.jpg"
               />
             </div>
@@ -168,25 +168,25 @@ const MinistryTeamsPage = ({ pageContext }) => {
           <div className="grid grid-cols-2 md:grid-rows-1 md:grid-cols-4 gap-4">
             <div className="">
               <StaticImage
-                alt="Ministry Teams"
+                alt="A couple members of the art and design ministry team painting on large boards to be displayed in the church lobby"
                 src="../../images/ministry-teams-1.jpg"
               />
             </div>
             <div className="">
               <StaticImage
-                alt="Ministry Teams"
+                alt="Small kids doing energetic morning exercises along with their teachers at the church basement"
                 src="../../images/ministry-teams-2.jpg"
               />
             </div>
             <div className="">
               <StaticImage
-                alt="Ministry Teams"
+                alt="Various members of our host team welcoming and talking to new and returning people at the church lobby"
                 src="../../images/ministry-teams-3.jpg"
               />
             </div>
             <div className="">
               <StaticImage
-                alt="Ministry Teams"
+                alt="Servants team member blowing grass away from the sidewalks"
                 src="../../images/ministry-teams-4.jpg"
               />
             </div>

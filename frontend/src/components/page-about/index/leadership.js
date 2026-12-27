@@ -10,6 +10,7 @@ const LeadershipSection = ({ elders = [] }) => {
       info={{
         gatsbyImageData:
           elder.TeamMember?.Headshot?.file?.childImageSharp?.gatsbyImageData,
+        imgAlt: elder.TeamMember?.Headshot?.alternativeText,
         name: elder.TeamMember?.DisplayName,
         role: elder.Role,
       }}

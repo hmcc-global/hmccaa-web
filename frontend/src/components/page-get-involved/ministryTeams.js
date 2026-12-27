@@ -274,7 +274,7 @@ const MinistryTeams = () => (
       <StaticImage
         src="../../images/ministry-teams-wide.jpg"
         width={1180}
-        alt="Ministry Teams Hero"
+        alt="Large group of roughly 100 undergraduate students wearing matching life group sweatshirts and posing together outdoors"
       />
     </div>
   </div>

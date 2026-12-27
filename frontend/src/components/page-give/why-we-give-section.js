@@ -9,7 +9,7 @@ const WhyWeGiveSection = () => (
         <StaticImage
           src="../../images/give-why-we-give.jpg"
           width={540}
-          alt="Why we give"
+          alt="A woman coming before a large wooden cross to stick a sticker on it, as a symbolism of laying her sins on the cross"
         />
       </div>
     </div>

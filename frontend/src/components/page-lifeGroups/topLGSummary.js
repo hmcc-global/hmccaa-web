@@ -14,6 +14,7 @@ const TopLGSummary = ({ oembed }) => {
       <div className="flex flex-col lg:flex-row gap-y-5 content-image">
         <OEmbedVideo
           oembedString={oembed}
+          defaultTitle="Video explaining what Life Group is all about"
           className={`${mediaWrapper} lg:order-1 text-center image-container`}
         />
         <div className="text-left content-container">

@@ -15,7 +15,7 @@ const Images = ({ images }) => (
         {file?.childImageSharp?.gatsbyImageData && (
           <GatsbyImage
             image={file.childImageSharp.gatsbyImageData}
-            alt={alternativeText || `Life Group Image ${index + 1}`}
+            alt={alternativeText || `Life Group ${index + 1}`}
             className="w-full aspect-[4/3]"
             objectFit="cover"
           />

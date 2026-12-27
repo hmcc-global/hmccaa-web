@@ -7,7 +7,7 @@ const Transformation = () => (
     <div className="max-w-[26.25rem] md:max-w-none image-container">
       <StaticImage
         src="../../images/transformation-classes.jpg"
-        alt="Transformation Class"
+        alt="A man teaching a class of students in a room with a microphone and PowerPoint slides"
       />
     </div>
     <div className="content-container flex flex-col gap-y-5">

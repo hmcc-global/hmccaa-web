@@ -51,6 +51,7 @@ export const pageQuery = graphql`
         TeamMember {
           DisplayName
           Headshot {
+            alternativeText
             file {
               childImageSharp {
                 gatsbyImageData

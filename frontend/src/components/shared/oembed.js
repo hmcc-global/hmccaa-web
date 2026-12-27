@@ -1,16 +1,21 @@
 import React from "react";
 import { getYouTubeEmbedUrl } from "./videoUrl";
 
-function OEmbedVideo({ oembedString, className = "", fallbackUrl }) {
+function OEmbedVideo({
+  oembedString,
+  className = "",
+  fallbackUrl,
+  defaultTitle = "Video",
+}) {
   let embedUrl = null;
-  let title = "Video";
+  let title = defaultTitle;
 
   if (oembedString && typeof oembedString === "string") {
     try {
       const parsed = JSON.parse(oembedString.replace(/\\\\/g, "\\"));
       if (parsed?.url) {
         embedUrl = getYouTubeEmbedUrl(parsed.url);
-        title = parsed.title || "Video";
+        title = parsed.title || defaultTitle;
       }
     } catch (err) {
       console.error("Failed to parse oEmbed string:", err);

@@ -32,7 +32,7 @@ const LiveStream = () => {
                 <div>
                   <StaticImage
                     src="../../images/YouTube-watch.png"
-                    alt="Watch Sermon Online"
+                    alt="A laptop on a bright wooden chest drawer live-streaming a sermon from HMCC"
                   />
                 </div>
               </div>

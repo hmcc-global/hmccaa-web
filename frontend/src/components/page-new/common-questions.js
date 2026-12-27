@@ -41,7 +41,7 @@ const CommonQuestions = () => {
         <StaticImage
           src="../../images/transformation-center-building.jpg"
           width={440}
-          alt="Transformation Center"
+          alt="Rectangular white building with a blue sign in front saying Harvest Mission Community Church"
         />
       </div>
       <div className="flex flex-col gap-y-10 md:gap-y-8 collapsible-items md:col-start-26 md:col-span-24">

@@ -24,7 +24,7 @@ const MembershipPage = ({ pageContext }) => {
           <div className="gap-y-5 gap-x-15 flex flex-col lg:flex-row items-center lg:items-start">
             <div className="image-container lg:order-1">
               <StaticImage
-                alt="New Members"
+                alt="A group of new members on stage being recognized by the whole church"
                 src="../../images/new-members.jpg"
                 width={580}
               />
